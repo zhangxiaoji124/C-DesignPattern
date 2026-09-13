@@ -1,0 +1,11 @@
+# ninja log v6
+1	332	8109926795890965	CMakeFiles/C__.dir/main.cpp.obj	e4e61405f96e579a
+4	1582	8109942910141711	CMakeFiles/C__.dir/简单工厂模式.cpp.obj	590ff24c8215783e
+1695	1928	8109927813301039	C__.exe	47fa9d2834488b68
+9	584	8109942910196716	CMakeFiles/C__.dir/策略模式.cpp.obj	79ab675953997286
+1	431	8109943608111539	CMakeFiles/StrategyPattern.dir/策略模式.cpp.obj	6a990f2ddbb0429b
+431	656	8109943612415130	StrategyPattern.exe	4aff288e411db4d0
+1	1602	8109963833463449	CMakeFiles/DecorationPattern.dir/装饰模式.cpp.obj	bb463f3a89d29215
+1604	1818	8109963849482311	DecorationPattern.exe	52cf7c531196a469
+3	1419	8109964564684883	CMakeFiles/DecorationPattern.dir/装饰模式.cpp.obj	bb463f3a89d29215
+1419	1619	8109964578839838	DecorationPattern.exe	52cf7c531196a469
