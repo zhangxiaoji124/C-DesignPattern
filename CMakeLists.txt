@@ -11,3 +11,9 @@ add_executable(FactoryPattern "简单工厂模式.cpp")
 add_executable(StrategyPattern "策略模式.cpp")
 
 add_executable(DecorationPattern "装饰模式.cpp")
+
+add_executable(ProxyPattern "代理模式.cpp")
+
+add_executable(FactoryMethodPattern "工厂方法模式.cpp")
+
+add_executable(YuanPattern "原型模式.cpp")
