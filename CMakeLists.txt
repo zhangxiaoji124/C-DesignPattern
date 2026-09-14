@@ -3,7 +3,8 @@ project(C__)
 
 set(CMAKE_CXX_STANDARD 17)
 
-add_executable(C__ main.cpp)
+add_executable(C__ main.cpp
+        测试代码.cpp)
 
 # 只把简单工厂模式的文件编译成独立的 exe
 add_executable(FactoryPattern "简单工厂模式.cpp")
